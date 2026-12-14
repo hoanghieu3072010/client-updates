@@ -1,8 +1,8 @@
 {
-  "app": "TEN_APP_DUNG_NHU_TRONG_CODE",
+  "app": "hg_trug_hieu",
   "version": "1.0.0",
-  "assetId": 0,
-  "sha256": "SHA256_CUA_GOI_CAP_NHAT",
+  "assetId": 123456789,
+  "sha256": "SHA256_THUC_TE",
   "releaseNotes": "Initial release",
-  "signature": "CHU_KY_RSA_HOP_LE"
+  "signature": "CHU_KY_RSA_THUC_TE"
 }
