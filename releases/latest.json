@@ -2,7 +2,7 @@
   "app": "hg_trug_hieu",
   "version": "1.0.0",
   "assetId": 123456789,
-  "sha256": "SHA256_THUC_TE",
+  "sha256": "64_KY_TU_HEX_CUA_FILE_ZIP",
   "releaseNotes": "Initial release",
-  "signature": "CHU_KY_RSA_THUC_TE"
+  "signature": "ED25519_SIGNATURE"
 }
